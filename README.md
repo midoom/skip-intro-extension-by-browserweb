@@ -1,5 +1,4 @@
-# skip-intro-extension-by-browserweb
-skip intro extension by browserweb
+<img width="397" height="623" alt="image" src="https://github.com/user-attachments/assets/e3f8e64f-548e-4f0b-9f09-3370f45734d1" />
 
 # ⏭ Skip Intro — Extension Edge / Chrome
 
